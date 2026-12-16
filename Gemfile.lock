@@ -86,8 +86,8 @@ GEM
       smart_properties
     bigdecimal (3.1.8)
     bindex (0.8.1)
-    bootsnap (1.18.4)
-      msgpack (~> 1.2)
+    bootsnap (1.27.0)
+      msgpack (~> 1.5)
     brakeman (6.2.2)
       racc
     builder (3.3.0)
@@ -169,7 +169,7 @@ GEM
     method_source (1.1.0)
     mini_mime (1.1.5)
     minitest (5.25.3)
-    msgpack (1.7.5)
+    msgpack (1.8.7)
     net-imap (0.5.1)
       date
       net-protocol
